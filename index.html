@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpotDraft — Contract Management at the Speed of Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#" class="logo" aria-label="SpotDraft Home">
+        <svg width="160" height="32" viewBox="0 0 160 32" fill="none">
+          <text x="0" y="24" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="currentColor">SpotDraft</text>
+        </svg>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <button class="nav-link" aria-expanded="false">Product <span class="chevron"></span></button>
+            <div class="mega-menu">
+              <div class="mega-menu-inner">
+                <div class="mega-col">
+                  <h4>AI & Intelligence</h4>
+                  <a href="#">SpotDraft AI</a>
+                  <a href="#">VerifAI</a>
+                  <a href="#">Contract Analytics</a>
+                  <a href="#">Sidebar</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Core Platform</h4>
+                  <a href="#">Workflows</a>
+                  <a href="#">Templates</a>
+                  <a href="#">Contract Editor</a>
+                  <a href="#">Repository</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Execution</h4>
+                  <a href="#">eSignatures</a>
+                  <a href="#">Clickthrough</a>
+                  <a href="#">Campaigns</a>
+                  <a href="#">Intake</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Connect</h4>
+                  <a href="#">Integrations</a>
+                  <a href="#">Legal Hub</a>
+                  <a href="#">Reporting</a>
+                  <a href="#">Aadhaar eSign</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button class="nav-link" aria-expanded="false">Solutions <span class="chevron"></span></button>
+            <div class="mega-menu">
+              <div class="mega-menu-inner">
+                <div class="mega-col">
+                  <h4>By Team</h4>
+                  <a href="#">Legal</a>
+                  <a href="#">Sales</a>
+                  <a href="#">Finance</a>
+                  <a href="#">HR</a>
+                  <a href="#">Procurement</a>
+                </div>
+                <div class="mega-col">
+                  <h4>By Industry</h4>
+                  <a href="#">SaaS</a>
+                  <a href="#">HRTech</a>
+                  <a href="#">EdTech</a>
+                  <a href="#">HealthTech</a>
+                  <a href="#">FinTech</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button class="nav-link" aria-expanded="false">Discover <span class="chevron"></span></button>
+            <div class="mega-menu">
+              <div class="mega-menu-inner">
+                <div class="mega-col">
+                  <h4>Learn</h4>
+                  <a href="#">Resources</a>
+                  <a href="#">Blog</a>
+                  <a href="#">Podcast</a>
+                  <a href="#">Events</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Explore</h4>
+                  <a href="#">Customer Stories</a>
+                  <a href="#">Compare</a>
+                  <a href="#">Legal Life</a>
+                  <a href="#">Beacon</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Company</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn-text">Log in</a>
+        <a href="#" class="btn-primary-nav">Request a Demo</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Trusted by 450+ companies worldwide
+      </div>
+      <h1 class="hero-title">
+        Contract management<br />
+        <span class="hero-title-accent">at the speed of business</span>
+      </h1>
+      <p class="hero-subtitle">
+        SpotDraft's AI-powered contract lifecycle management solution scales with your business
+        and gives you control of your contracting process from Day One.
+      </p>
+      <div class="hero-ctas">
+        <a href="#" class="btn-primary">Request a Demo</a>
+        <a href="#" class="btn-secondary">
+          <span class="play-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><polygon points="4,2 14,8 4,14" fill="currentColor"/></svg>
+          </span>
+          Take a Product Tour
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== LOGO CAROUSEL ===================== -->
+  <section class="logos-section">
+    <div class="container">
+      <p class="logos-label">Powering contract excellence at industry leaders</p>
+    </div>
+    <div class="logo-carousel">
+      <div class="logo-track">
+        <div class="logo-item">Abnormal Security</div>
+        <div class="logo-item">IPSY</div>
+        <div class="logo-item">Guideline</div>
+        <div class="logo-item">Chaberton Energy</div>
+        <div class="logo-item">Notion</div>
+        <div class="logo-item">Beamery</div>
+        <div class="logo-item">Chargebee</div>
+        <div class="logo-item">BrowserStack</div>
+        <div class="logo-item">Unacademy</div>
+        <div class="logo-item">Turing</div>
+        <!-- Duplicate for seamless scroll -->
+        <div class="logo-item">Abnormal Security</div>
+        <div class="logo-item">IPSY</div>
+        <div class="logo-item">Guideline</div>
+        <div class="logo-item">Chaberton Energy</div>
+        <div class="logo-item">Notion</div>
+        <div class="logo-item">Beamery</div>
+        <div class="logo-item">Chargebee</div>
+        <div class="logo-item">BrowserStack</div>
+        <div class="logo-item">Unacademy</div>
+        <div class="logo-item">Turing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCT FEATURES (Accordion style like IronClad) ===================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Platform</span>
+        <h2 class="section-title">One platform.<br /><span class="accent">Every stage of the contract.</span></h2>
+        <p class="section-desc">From drafting to signature to renewal, SpotDraft automates and streamlines your entire contract lifecycle.</p>
+      </div>
+
+      <div class="features-accordion">
+        <div class="feature-tabs">
+          <button class="feature-tab active" data-tab="workflows">
+            <div class="tab-number">01</div>
+            <div class="tab-content">
+              <h3>Workflows</h3>
+              <p>Take control of your contract process. Move contracts from draft to signature without endless email chains.</p>
+            </div>
+            <div class="tab-progress"><div class="tab-progress-bar"></div></div>
+          </button>
+          <button class="feature-tab" data-tab="negotiation">
+            <div class="tab-number">02</div>
+            <div class="tab-content">
+              <h3>Negotiation &amp; Collaboration</h3>
+              <p>Negotiate smarter, together. A shared space for Legal and Business teams to review, redline, and finalize contracts.</p>
+            </div>
+            <div class="tab-progress"><div class="tab-progress-bar"></div></div>
+          </button>
+          <button class="feature-tab" data-tab="repository">
+            <div class="tab-number">03</div>
+            <div class="tab-content">
+              <h3>Repository &amp; Management</h3>
+              <p>Keep every contract in one secure hub. Consolidate all your contracts in a single, searchable repository.</p>
+            </div>
+            <div class="tab-progress"><div class="tab-progress-bar"></div></div>
+          </button>
+          <button class="feature-tab" data-tab="analytics">
+            <div class="tab-number">04</div>
+            <div class="tab-content">
+              <h3>Analytics &amp; Insights</h3>
+              <p>Make data-driven decisions at every stage. Surface actionable insights about your contracting processes.</p>
+            </div>
+            <div class="tab-progress"><div class="tab-progress-bar"></div></div>
+          </button>
+          <button class="feature-tab" data-tab="esignatures">
+            <div class="tab-number">05</div>
+            <div class="tab-content">
+              <h3>eSignatures</h3>
+              <p>Complete every contract with secure digital signatures. Fully compliant with GDPR, ESIGN, and global standards.</p>
+            </div>
+            <div class="tab-progress"><div class="tab-progress-bar"></div></div>
+          </button>
+        </div>
+
+        <div class="feature-display">
+          <div class="feature-panel active" id="panel-workflows">
+            <div class="feature-visual">
+              <div class="mock-ui">
+                <div class="mock-header">
+                  <span class="mock-dot red"></span>
+                  <span class="mock-dot yellow"></span>
+                  <span class="mock-dot green"></span>
+                  <span class="mock-title">Contract Workflow</span>
+                </div>
+                <div class="mock-body">
+                  <div class="workflow-node start">Draft Created</div>
+                  <div class="workflow-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                  </div>
+                  <div class="workflow-node">
+                    <div class="workflow-condition">If deal &gt; $50K</div>
+                    <div class="workflow-branch">
+                      <span class="branch yes">VP Approval</span>
+                      <span class="branch no">Auto-approve</span>
+                    </div>
+                  </div>
+                  <div class="workflow-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                  </div>
+                  <div class="workflow-node end">Ready for Signature</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-panel" id="panel-negotiation">
+            <div class="feature-visual">
+              <div class="mock-ui">
+                <div class="mock-header">
+                  <span class="mock-dot red"></span>
+                  <span class="mock-dot yellow"></span>
+                  <span class="mock-dot green"></span>
+                  <span class="mock-title">Contract Editor</span>
+                </div>
+                <div class="mock-body editor-mock">
+                  <div class="editor-line">
+                    <span class="line-number">1</span>
+                    <span class="line-text">This Agreement is entered into as of...</span>
+                  </div>
+                  <div class="editor-line highlight-red">
+                    <span class="line-number">2</span>
+                    <span class="line-text"><del>30-day termination notice</del></span>
+                    <span class="redline-badge">Redline</span>
+                  </div>
+                  <div class="editor-line highlight-green">
+                    <span class="line-number">3</span>
+                    <span class="line-text"><ins>60-day termination notice</ins></span>
+                    <span class="suggestion-badge">Suggested</span>
+                  </div>
+                  <div class="editor-line">
+                    <span class="line-number">4</span>
+                    <span class="line-text">The governing law shall be...</span>
+                  </div>
+                  <div class="editor-comment">
+                    <div class="comment-avatar">AJ</div>
+                    <div class="comment-text">Updated per legal review. @Sarah please confirm.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-panel" id="panel-repository">
+            <div class="feature-visual">
+              <div class="mock-ui">
+                <div class="mock-header">
+                  <span class="mock-dot red"></span>
+                  <span class="mock-dot yellow"></span>
+                  <span class="mock-dot green"></span>
+                  <span class="mock-title">Contract Repository</span>
+                </div>
+                <div class="mock-body table-mock">
+                  <div class="table-row header-row">
+                    <span>Contract</span><span>Status</span><span>Renewal</span><span>Value</span>
+                  </div>
+                  <div class="table-row">
+                    <span>Acme Corp MSA</span><span class="status-active">Active</span><span>Mar 2026</span><span>$120K</span>
+                  </div>
+                  <div class="table-row">
+                    <span>TechFlow SaaS</span><span class="status-review">In Review</span><span>Jun 2026</span><span>$85K</span>
+                  </div>
+                  <div class="table-row">
+                    <span>DataSync NDA</span><span class="status-active">Active</span><span>Sep 2026</span><span>$45K</span>
+                  </div>
+                  <div class="table-row">
+                    <span>CloudBase License</span><span class="status-pending">Pending</span><span>Dec 2026</span><span>$200K</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-panel" id="panel-analytics">
+            <div class="feature-visual">
+              <div class="mock-ui">
+                <div class="mock-header">
+                  <span class="mock-dot red"></span>
+                  <span class="mock-dot yellow"></span>
+                  <span class="mock-dot green"></span>
+                  <span class="mock-title">Contract Analytics</span>
+                </div>
+                <div class="mock-body analytics-mock">
+                  <div class="analytics-cards">
+                    <div class="analytics-card">
+                      <div class="analytics-value">4.2 days</div>
+                      <div class="analytics-label">Avg. Approval Time</div>
+                      <div class="analytics-trend down">-23% vs last quarter</div>
+                    </div>
+                    <div class="analytics-card">
+                      <div class="analytics-value">94%</div>
+                      <div class="analytics-label">On-time Renewals</div>
+                      <div class="analytics-trend up">+12% vs last quarter</div>
+                    </div>
+                  </div>
+                  <div class="analytics-chart">
+                    <div class="chart-bar" style="--height: 40%"><span>Legal</span></div>
+                    <div class="chart-bar" style="--height: 65%"><span>Sales</span></div>
+                    <div class="chart-bar" style="--height: 85%"><span>Finance</span></div>
+                    <div class="chart-bar" style="--height: 55%"><span>HR</span></div>
+                    <div class="chart-bar" style="--height: 75%"><span>Ops</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="feature-panel" id="panel-esignatures">
+            <div class="feature-visual">
+              <div class="mock-ui">
+                <div class="mock-header">
+                  <span class="mock-dot red"></span>
+                  <span class="mock-dot yellow"></span>
+                  <span class="mock-dot green"></span>
+                  <span class="mock-title">eSignature</span>
+                </div>
+                <div class="mock-body esign-mock">
+                  <div class="esign-doc">
+                    <div class="esign-field">
+                      <label>Signatory</label>
+                      <div class="signature-line">
+                        <svg class="signature-svg" viewBox="0 0 200 60">
+                          <path d="M10,45 C30,10 50,50 80,30 S120,10 150,35 S170,50 190,25" stroke="var(--accent)" stroke-width="2" fill="none" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="esign-field">
+                      <label>Date</label>
+                      <span class="esign-date">March 11, 2026</span>
+                    </div>
+                  </div>
+                  <div class="compliance-badges">
+                    <span class="compliance-badge">GDPR</span>
+                    <span class="compliance-badge">ESIGN</span>
+                    <span class="compliance-badge">eIDAS</span>
+                    <span class="compliance-badge">HIPAA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AI SECTION (Harvey-inspired dark section) ===================== -->
+  <section class="ai-section">
+    <div class="ai-bg-grid"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-eyebrow">SpotDraft AI</span>
+        <h2 class="section-title">Intelligence built<br /><span class="accent">into every contract</span></h2>
+        <p class="section-desc">From intelligent drafting to risk flagging and data extraction, SpotDraft's AI works across every stage of your contract lifecycle.</p>
+      </div>
+
+      <div class="ai-features-grid">
+        <div class="ai-card">
+          <div class="ai-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Contract Data Intelligence</h3>
+          <p>Automatically extract and structure key data points from any contract. Identify counterparties, governing law, payment terms, and more.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 10v6l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Negotiation Intelligence</h3>
+          <p>AI-powered risk flagging and clause suggestions that help your team negotiate faster and with greater confidence.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M8 24l6-8 4 4 6-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>VerifAI</h3>
+          <p>Review contracts against your playbook in seconds. VerifAI ensures every clause meets your standards before it reaches the counterparty.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INTEGRATIONS ===================== -->
+  <section class="integrations-section">
+    <div class="container">
+      <div class="integrations-layout">
+        <div class="integrations-text">
+          <span class="section-eyebrow">Integrations</span>
+          <h2 class="section-title">Connects with the tools<br /><span class="accent">you already use</span></h2>
+          <p class="section-desc">SpotDraft integrates seamlessly with your existing tech stack, so your team can work where they're already comfortable.</p>
+          <a href="#" class="btn-outline">View All Integrations</a>
+        </div>
+        <div class="integrations-grid">
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#0176D3"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">SF</text></svg>
+            </div>
+            <span>Salesforce</span>
+          </div>
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#4285F4"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">G</text></svg>
+            </div>
+            <span>Google Drive</span>
+          </div>
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#4A154B"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">S</text></svg>
+            </div>
+            <span>Slack</span>
+          </div>
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#0052CC"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">J</text></svg>
+            </div>
+            <span>Jira</span>
+          </div>
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#EA4335"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">G</text></svg>
+            </div>
+            <span>Gmail</span>
+          </div>
+          <div class="integration-card">
+            <div class="integration-icon">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#333"/><text x="20" y="25" text-anchor="middle" fill="white" font-size="12" font-weight="600">DS</text></svg>
+            </div>
+            <span>DocuSign</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== IMPLEMENTATION TIMELINE ===================== -->
+  <section class="timeline-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Implementation</span>
+        <h2 class="section-title">Up and running<br /><span class="accent">in weeks, not months</span></h2>
+        <p class="section-desc">Our dedicated implementation team ensures you're live faster than you thought possible.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-week">Week 1</div>
+            <h3>Discovery &amp; Dream-Mapping</h3>
+            <ul>
+              <li>Access to core features from Day 1</li>
+              <li>Dedicated implementation team assigned</li>
+              <li>Bespoke customized plan created</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-week">Week 6</div>
+            <h3>Full Launch</h3>
+            <ul>
+              <li>Templates, approvals, and integrations live</li>
+              <li>All teams trained and onboarded</li>
+              <li>Dashboards operational with insights</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot pulse"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-week">Beyond</div>
+            <h3>Continuous Partnership</h3>
+            <ul>
+              <li>Continuous upgrades and new features</li>
+              <li>Quarterly strategy sessions</li>
+              <li>New-hire enablement programs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-eyebrow">Customer Stories</span>
+        <h2 class="section-title">Loved by legal teams<br /><span class="accent">around the world</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card featured">
+          <div class="testimonial-quote">
+            <svg class="quote-icon" width="32" height="24" viewBox="0 0 32 24" fill="none">
+              <path d="M0 24V14.4C0 4.8 6.4 0 12.8 0l1.6 4.8C8 6.4 7.2 10.4 7.2 14.4H12.8V24H0ZM17.6 24V14.4C17.6 4.8 24 0 30.4 0L32 4.8C25.6 6.4 24.8 10.4 24.8 14.4H30.4V24H17.6Z" fill="currentColor"/>
+            </svg>
+            <p>Our users found SpotDraft so intuitive that adoption was effortless. The platform just works the way legal teams think.</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">SK</div>
+            <div class="author-info">
+              <strong>Susan Koenig</strong>
+              <span>Abnormal Security</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            <svg class="quote-icon" width="32" height="24" viewBox="0 0 32 24" fill="none">
+              <path d="M0 24V14.4C0 4.8 6.4 0 12.8 0l1.6 4.8C8 6.4 7.2 10.4 7.2 14.4H12.8V24H0ZM17.6 24V14.4C17.6 4.8 24 0 30.4 0L32 4.8C25.6 6.4 24.8 10.4 24.8 14.4H30.4V24H17.6Z" fill="currentColor"/>
+            </svg>
+            <p>Before SpotDraft, we were completely reactive. Now we have full visibility and control over every contract in our pipeline.</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">AC</div>
+            <div class="author-info">
+              <strong>Anna Claveria Brannan</strong>
+              <span>IPSY</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            <svg class="quote-icon" width="32" height="24" viewBox="0 0 32 24" fill="none">
+              <path d="M0 24V14.4C0 4.8 6.4 0 12.8 0l1.6 4.8C8 6.4 7.2 10.4 7.2 14.4H12.8V24H0ZM17.6 24V14.4C17.6 4.8 24 0 30.4 0L32 4.8C25.6 6.4 24.8 10.4 24.8 14.4H30.4V24H17.6Z" fill="currentColor"/>
+            </svg>
+            <p>SpotDraft isn't just a vendor. They're a real partner who understands the challenges of scaling a legal function.</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">MN</div>
+            <div class="author-info">
+              <strong>Micah Nessan</strong>
+              <span>Guideline</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            <svg class="quote-icon" width="32" height="24" viewBox="0 0 32 24" fill="none">
+              <path d="M0 24V14.4C0 4.8 6.4 0 12.8 0l1.6 4.8C8 6.4 7.2 10.4 7.2 14.4H12.8V24H0ZM17.6 24V14.4C17.6 4.8 24 0 30.4 0L32 4.8C25.6 6.4 24.8 10.4 24.8 14.4H30.4V24H17.6Z" fill="currentColor"/>
+            </svg>
+            <p>The Microsoft Word desktop editor was a game-changer for our team. It fits right into our existing workflow.</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">RA</div>
+            <div class="author-info">
+              <strong>Reason Abajuo</strong>
+              <span>Chaberton Energy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AWARDS & SECURITY ===================== -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-block awards">
+          <span class="section-eyebrow">Recognition</span>
+          <h3>Award-winning platform</h3>
+          <div class="awards-grid">
+            <div class="award-item">
+              <div class="award-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="20" r="14" stroke="currentColor" stroke-width="2"/>
+                  <path d="M16 34l-2 10 10-5 10 5-2-10" stroke="currentColor" stroke-width="2" fill="none"/>
+                  <text x="24" y="24" text-anchor="middle" fill="currentColor" font-size="10" font-weight="600">G2</text>
+                </svg>
+              </div>
+              <span>G2 Leader<br/>Fall 2025</span>
+            </div>
+            <div class="award-item">
+              <div class="award-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <rect x="8" y="8" width="32" height="32" rx="6" stroke="currentColor" stroke-width="2"/>
+                  <text x="24" y="28" text-anchor="middle" fill="currentColor" font-size="9" font-weight="600">IDC</text>
+                </svg>
+              </div>
+              <span>IDC MarketScape<br/>Leader</span>
+            </div>
+            <div class="award-item">
+              <div class="award-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <polygon points="24,4 30,18 46,18 33,28 37,44 24,34 11,44 15,28 2,18 18,18" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+              </div>
+              <span>Fast Company<br/>Most Innovative</span>
+            </div>
+            <div class="award-item">
+              <div class="award-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+                  <text x="24" y="29" text-anchor="middle" fill="currentColor" font-size="8" font-weight="700">Forbes</text>
+                </svg>
+              </div>
+              <span>Forbes<br/>100 To Watch</span>
+            </div>
+          </div>
+        </div>
+        <div class="trust-block security">
+          <span class="section-eyebrow">Security &amp; Compliance</span>
+          <h3>Enterprise-grade security</h3>
+          <p>Your data is protected by the highest industry standards.</p>
+          <div class="security-badges">
+            <div class="security-badge">
+              <div class="badge-shield">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 2L4 7v7c0 6.5 4.3 12.6 10 14 5.7-1.4 10-7.5 10-14V7L14 2z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M10 14l3 3 5-6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+              </div>
+              <span>ISO 27001</span>
+            </div>
+            <div class="security-badge">
+              <div class="badge-shield">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 2L4 7v7c0 6.5 4.3 12.6 10 14 5.7-1.4 10-7.5 10-14V7L14 2z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M10 14l3 3 5-6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+              </div>
+              <span>SOC 2</span>
+            </div>
+            <div class="security-badge">
+              <div class="badge-shield">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 2L4 7v7c0 6.5 4.3 12.6 10 14 5.7-1.4 10-7.5 10-14V7L14 2z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M10 14l3 3 5-6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+              </div>
+              <span>GDPR</span>
+            </div>
+            <div class="security-badge">
+              <div class="badge-shield">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 2L4 7v7c0 6.5 4.3 12.6 10 14 5.7-1.4 10-7.5 10-14V7L14 2z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M10 14l3 3 5-6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+              </div>
+              <span>HIPAA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>See SpotDraft in action today</h2>
+        <p>Join 450+ companies transforming their contract management. Get started in weeks, not months.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn-primary large">Request a Demo</a>
+          <a href="#" class="btn-secondary light">Take a Product Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <svg width="140" height="28" viewBox="0 0 140 28" fill="none">
+              <text x="0" y="22" font-family="Playfair Display, serif" font-size="22" font-weight="700" fill="currentColor">SpotDraft</text>
+            </svg>
+          </a>
+          <p class="footer-tagline">Contract management at the speed of business.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M4.5 3a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM3 8h3v9H3V8zm5.5 0H11v1.2h.03C11.5 8.5 12.7 8 14 8c3 0 3.5 2 3.5 4.5V17h-3v-4c0-1-.02-2.2-1.4-2.2-1.4 0-1.6 1.1-1.6 2.1V17h-3V8z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M17.8 6.2s-.2-1.3-.7-1.8c-.7-.7-1.4-.7-1.8-.7C12.8 3.5 10 3.5 10 3.5s-2.8 0-5.3.2c-.4 0-1.1 0-1.8.7-.5.5-.7 1.8-.7 1.8S2 7.7 2 9.2v1.4c0 1.5.2 3 .2 3s.2 1.3.7 1.8c.7.7 1.6.7 2 .7 1.4.1 5.1.2 5.1.2s2.8 0 5.3-.2c.4 0 1.1 0 1.8-.7.5-.5.7-1.8.7-1.8s.2-1.5.2-3V9.2c0-1.5-.2-3-.2-3zM8.5 12.5v-5l4.5 2.5-4.5 2.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M11 17V10.5h2.2l.3-2.5H11V6.5c0-.7.2-1.2 1.2-1.2H13.5V3.1c-.4 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6V8H5.5v2.5H8V17h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2c2.2 0 2.4 0 3.3.1.8 0 1.2.2 1.5.3.4.1.6.3.9.6.3.3.5.5.6.9.1.3.2.7.3 1.5 0 .9.1 1.1.1 3.3s0 2.4-.1 3.3c0 .8-.2 1.2-.3 1.5-.1.4-.3.6-.6.9-.3.3-.5.5-.9.6-.3.1-.7.2-1.5.3-.9 0-1.1.1-3.3.1s-2.4 0-3.3-.1c-.8 0-1.2-.2-1.5-.3-.4-.1-.6-.3-.9-.6-.3-.3-.5-.5-.6-.9-.1-.3-.2-.7-.3-1.5 0-.9-.1-1.1-.1-3.3s0-2.4.1-3.3c0-.8.2-1.2.3-1.5.1-.4.3-.6.6-.9.3-.3.5-.5.9-.6.3-.1.7-.2 1.5-.3C7.6 2 7.8 2 10 2zm0 1.4c-2.1 0-2.4 0-3.2.1-.7 0-1.1.2-1.3.3-.3.1-.6.3-.8.5-.2.2-.4.5-.5.8-.1.2-.2.6-.3 1.3 0 .8-.1 1.1-.1 3.2s0 2.4.1 3.2c0 .7.2 1.1.3 1.3.1.3.3.6.5.8.2.2.5.4.8.5.2.1.6.2 1.3.3.8 0 1.1.1 3.2.1s2.4 0 3.2-.1c.7 0 1.1-.2 1.3-.3.3-.1.6-.3.8-.5.2-.2.4-.5.5-.8.1-.2.2-.6.3-1.3 0-.8.1-1.1.1-3.2s0-2.4-.1-3.2c0-.7-.2-1.1-.3-1.3-.1-.3-.3-.6-.5-.8-.2-.2-.5-.4-.8-.5-.2-.1-.6-.2-1.3-.3-.8 0-1.1-.1-3.2-.1zm0 2.4a4.2 4.2 0 110 8.4 4.2 4.2 0 010-8.4zm0 6.9a2.7 2.7 0 100-5.4 2.7 2.7 0 000 5.4zm5.3-7.1a1 1 0 11-2 0 1 1 0 012 0z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#">SpotDraft AI</a>
+          <a href="#">Workflows</a>
+          <a href="#">Templates</a>
+          <a href="#">eSignatures</a>
+          <a href="#">Repository</a>
+          <a href="#">Analytics</a>
+          <a href="#">Integrations</a>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <a href="#">Legal</a>
+          <a href="#">Sales</a>
+          <a href="#">Finance</a>
+          <a href="#">HR</a>
+          <a href="#">Procurement</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Blog</a>
+          <a href="#">Podcast</a>
+          <a href="#">Customer Stories</a>
+          <a href="#">Events</a>
+          <a href="#">Help Centre</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Newsroom</a>
+          <a href="#">Press Kit</a>
+          <a href="#">Partnerships</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span>&copy; SpotDraft 2026. All rights reserved.</span>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Trust Center</a>
+        </div>
+        <div class="footer-cert">
+          <span>ISO/IEC 27001:2013 Certified</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
